@@ -6,6 +6,6 @@
     "checkThirdParty": false
   },
   "diagnostics": {
-    "globals": ["hl", "a"]
+    "globals": ["hl", "h"]
   }
 }
