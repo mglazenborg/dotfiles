@@ -1,6 +1,9 @@
--- Learn how to configure Hyprland: https://wiki.hypr.land/Configuring/Start/
+h = require("helpers")
 
-require("helpers")
+-- Globals
+mainMod = "SUPER"
+ipc = "noctalia msg "
+isLaptop = h.is_laptop()
 
 -- Core configuration modules.
 require("autostart")
@@ -9,6 +12,6 @@ require("input")
 require("looknfeel")
 require("monitors")
 require("windows")
+require("workspaces")
 
--- Load all keybinding definitions.
-a.require_all(os.getenv("HOME") .. "/.config/hypr/bindings", "bindings")
+require("./bindings/*")

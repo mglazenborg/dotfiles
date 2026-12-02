@@ -21,7 +21,7 @@ alias gcm='git commit -m'
 alias gcam='git commit -a -m'
 alias gcad='git commit -a --amend'
 
-# SSH
+# SSH under WSL
 if grep -qi microsoft /proc/version 2>/dev/null; then
     alias ssh="ssh.exe"
     alias ssh-add="ssh-add.exe"

@@ -1,0 +1,49 @@
+[bar.default]
+position = "top"
+thickness = 26
+layer = "top"
+reserve_space = true
+
+# Full-width bar
+margin_ends = 0
+margin_edge = 0
+radius = 0
+concave_edge_corners = false
+
+widget_spacing = 8
+scale = 0.8
+
+start = ["workspaces"]
+center = ["screenshot", "caffeine", "notifications", "clock", "weather", "updater"]
+end = ["tray", "bluetooth", "network", "volume", "battery"]
+
+[widget.workspaces]
+empty_color = "on_surface"
+occupied_color = "on_surface"
+show_icons = false
+style = "focus_hint"
+
+[widget.clock]
+anchor = true
+format = "{:%H:%M %A, %b %d}"
+
+[widget.weather]
+peek = true
+peek_delay_ms = 200
+show_condition = false
+show_tooltip = false
+
+[widget.updater]
+glyph = "reboot"
+show_tooltip = false
+hide_on_empty = true
+type = "yuuto/arch-updater:widget"
+
+[widget.tray]
+peek = true
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+show_label = false

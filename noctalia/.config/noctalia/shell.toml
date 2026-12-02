@@ -1,0 +1,23 @@
+[shell]
+corner_radius_scale = 0.0
+font_family = "JetBrainsMono Nerd Font"
+
+[shell.launcher]
+categories = false
+layout = "simple"
+
+[shell.panel]
+border_color = "primary"
+control_center_placement = "floating"
+open_near_click_control_center = true
+session_placement = "floating"
+session_position = "center"
+
+[shell.screenshot]
+directory = "/home/mglazenborg/Pictures/Screenshots"
+
+[shell.session]
+show_shortcuts = false
+
+[theme]
+builtin = "Tokyo-Night"

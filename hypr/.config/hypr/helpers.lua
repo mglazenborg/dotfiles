@@ -1,6 +1,6 @@
-a = a or {}
+local M = {}
 
-function a.bind(keys, description, dispatcher, options)
+function M.bind(keys, description, dispatcher, options)
 	local opts = options or {}
 
 	if description then
@@ -14,7 +14,7 @@ function a.bind(keys, description, dispatcher, options)
 	hl.bind(keys, dispatcher, opts)
 end
 
-function a.window(match, rules)
+function M.window(match, rules)
 	rules.match = rules.match or {}
 
 	if type(match) == "string" then
@@ -28,27 +28,16 @@ function a.window(match, rules)
 	hl.window_rule(rules)
 end
 
-function a.require_all(dir, module_prefix, options)
-	local handle = io.popen(
-		"find "
-			.. "'"
-			.. dir:gsub("'", "'\\''")
-			.. "'"
-			.. " -maxdepth 1 -type f -name '*.lua' -printf '%f\\n' 2>/dev/null | sort"
-	)
-	if handle then
-		for filename in handle:lines() do
-			local module = filename:gsub("%.lua$", "")
-			if module_prefix then
-				module = module_prefix .. "." .. module
-			end
-
-			if options and options.reload then
-				package.loaded[module] = nil
-			end
-
-			require(module)
+function M.is_laptop()
+	for index = 0, 3 do
+		local file = io.open("/sys/class/power_supply/BAT" .. index .. "/status", "r")
+		if file then
+			file:close()
+			return true
 		end
-		handle:close()
 	end
+
+	return false
 end
+
+return M

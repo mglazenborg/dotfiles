@@ -1,4 +1,0 @@
-#!/bin/bash
-
-rfkill unblock wifi
-exec acdn-launch-or-focus-tui nmtui
