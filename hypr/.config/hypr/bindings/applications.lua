@@ -11,4 +11,4 @@ h.bind(mainMod .. " + ALT + RETURN", "Tmux", "xdg-terminal-exec bash -c 'tmux at
 h.bind(mainMod .. " + SHIFT + M", "Spotify", "spotify-launcher")
 h.bind(mainMod .. " + SHIFT + O", "Obsidian", "obsidian")
 h.bind(mainMod .. " + SHIFT + SLASH", "Passwords", "1password")
-h.bind(mainMod .. " + SHIFT + D", "Docker", "xdg-terminal-exec lazydocker")
+h.bind(mainMod .. " + SHIFT + D", "Docker", "xdg-terminal-exec pkexec lazydocker")
