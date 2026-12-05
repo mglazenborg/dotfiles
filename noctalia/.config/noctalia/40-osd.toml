@@ -1,3 +1,6 @@
 [osd]
 border_color = "primary"
 follow_focused_output = true
+
+[osd.kinds]
+media = false
