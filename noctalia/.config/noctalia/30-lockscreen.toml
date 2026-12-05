@@ -1,3 +1,6 @@
+[lockscreen]
+transition = ["fade"]
+
 [idle]
 behavior_order = ["lock", "screen-off", "lock-and-suspend"]
 
