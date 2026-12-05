@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=Docker
+Comment=The lazier way to manage everything docker
+Exec=xdg-terminal-exec pkexec lazydocker
+TryExec=lazydocker
+Terminal=false
+Type=Application
+Icon=docker
+StartupNotify=true
