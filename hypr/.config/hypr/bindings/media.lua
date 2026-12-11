@@ -10,3 +10,6 @@ h.bind("XF86AudioNext", "Play next", "playerctl next", { locked = true })
 h.bind("XF86AudioPause", "Pause media", "playerctl play-pause", { locked = true })
 h.bind("XF86AudioPlay", "Resume media", "playerctl play-pause", { locked = true })
 h.bind("XF86AudioPrev", "Play previous", "playerctl previous", { locked = true })
+
+-- Discord PTT (F13)
+h.bind("code:191", "Discord PTT", hl.dsp.global("discord:discord-push-to-talk"))
