@@ -2,68 +2,68 @@ local active_border_color = "rgba(7aa2f7ee)"
 local inactive_border_color = "rgba(595959aa)"
 
 hl.config({
-	general = {
-		gaps_in = 5,
-		gaps_out = 10,
-		border_size = 2,
+  general = {
+    gaps_in = 5,
+    gaps_out = 10,
+    border_size = 2,
 
-		col = {
-			active_border = active_border_color,
-			inactive_border = inactive_border_color,
-		},
+    col = {
+      active_border = active_border_color,
+      inactive_border = inactive_border_color,
+    },
 
-		resize_on_border = true,
-		extend_border_grab_area = 8,
-		hover_icon_on_border = true,
-		-- Keep tearing off: async page flips fail with EINVAL on Intel i915 with
-		-- fullscreen VRR, freezing fullscreen games until you switch workspaces.
-		allow_tearing = false,
-		layout = "dwindle",
-	},
+    resize_on_border = true,
+    extend_border_grab_area = 8,
+    hover_icon_on_border = true,
+    -- Keep tearing off: async page flips fail with EINVAL on Intel i915 with
+    -- fullscreen VRR, freezing fullscreen games until you switch workspaces.
+    allow_tearing = false,
+    layout = "dwindle",
+  },
 
-	decoration = {
-		rounding = 0,
+  decoration = {
+    rounding = 0,
 
-		shadow = {
-			enabled = false,
-		},
+    shadow = {
+      enabled = false,
+    },
 
-		blur = {
-			enabled = false,
-		},
-	},
+    blur = {
+      enabled = false,
+    },
+  },
 
-	group = {
-		col = {
-			border_active = active_border_color,
-			border_inactive = inactive_border_color,
-		},
+  group = {
+    col = {
+      border_active = active_border_color,
+      border_inactive = inactive_border_color,
+    },
 
-		groupbar = {
-			font_size = 12,
-			font_family = "monospace",
-			font_weight_active = "ultraheavy",
-			font_weight_inactive = "normal",
-			indicator_height = 1,
-			indicator_gap = 5,
-			height = 22,
-			gaps_in = 5,
-			gaps_out = 0,
-			text_color = "rgb(ffffff)",
-			text_color_inactive = "rgba(ffffff90)",
-			col = {
-				active = "rgba(00000040)",
-				inactive = "rgba(00000020)",
-			},
-			gradients = true,
-			gradient_rounding = 0,
-			gradient_round_only_edges = false,
-		},
-	},
+    groupbar = {
+      font_size = 12,
+      font_family = "monospace",
+      font_weight_active = "ultraheavy",
+      font_weight_inactive = "normal",
+      indicator_height = 1,
+      indicator_gap = 5,
+      height = 22,
+      gaps_in = 5,
+      gaps_out = 0,
+      text_color = "rgb(ffffff)",
+      text_color_inactive = "rgba(ffffff90)",
+      col = {
+        active = "rgba(00000040)",
+        inactive = "rgba(00000020)",
+      },
+      gradients = true,
+      gradient_rounding = 0,
+      gradient_round_only_edges = false,
+    },
+  },
 
-	animations = {
-		enabled = true,
-	},
+  animations = {
+    enabled = true,
+  },
 })
 
 -- Default animations, see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Animations/
@@ -95,46 +95,46 @@ hl.animation({ leaf = "workspaces", enabled = false })
 hl.animation({ leaf = "monitorAdded", enabled = false })
 
 hl.config({
-	dwindle = {
-		preserve_split = true,
-		force_split = 2,
-	},
+  dwindle = {
+    preserve_split = true,
+    force_split = 2,
+  },
 
-	scrolling = {
-		column_width = 0.49,
-	},
+  scrolling = {
+    column_width = 0.49,
+  },
 
-	master = {
-		new_status = "master",
-	},
+  master = {
+    new_status = "master",
+  },
 
-	misc = {
-		disable_hyprland_logo = true,
-		disable_splash_rendering = true,
-		background_color = "rgb(000000)",
-		disable_scale_notification = true,
-		focus_on_activate = true,
-		anr_missed_pings = 3,
-		on_focus_under_fullscreen = 1,
-		initial_workspace_tracking = 0,
-		-- Keep VRR off: fullscreen VRR blanked some Intel and AMD displays on every
-		-- fullscreen toggle and bounced fullscreen video back out.
-		vrr = 0,
-		allow_session_lock_restore = true,
-	},
+  misc = {
+    disable_hyprland_logo = true,
+    disable_splash_rendering = true,
+    background_color = "rgb(000000)",
+    disable_scale_notification = true,
+    focus_on_activate = true,
+    anr_missed_pings = 3,
+    on_focus_under_fullscreen = 1,
+    initial_workspace_tracking = 0,
+    -- Keep VRR off: fullscreen VRR blanked some Intel and AMD displays on every
+    -- fullscreen toggle and bounced fullscreen video back out.
+    vrr = 0,
+    allow_session_lock_restore = true,
+  },
 
-	cursor = {
-		hide_on_key_press = true,
-		warp_on_change_workspace = 1,
-	},
+  cursor = {
+    hide_on_key_press = true,
+    warp_on_change_workspace = 1,
+  },
 
-	render = {
-		-- Keep HDR displays in SDR when a window goes fullscreen. Auto-switching
-		-- left SDR content looking washed out on the Pro Display XDR.
-		cm_auto_hdr = 0,
-	},
+  render = {
+    -- Keep HDR displays in SDR when a window goes fullscreen. Auto-switching
+    -- left SDR content looking washed out on the Pro Display XDR.
+    cm_auto_hdr = 1,
+  },
 
-	binds = {
-		hide_special_on_workspace_change = true,
-	},
+  binds = {
+    hide_special_on_workspace_change = true,
+  },
 })
