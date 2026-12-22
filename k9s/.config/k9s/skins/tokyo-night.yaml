@@ -1,0 +1,174 @@
+# -----------------------------------------------------------------------------
+# Tokyo Night skin
+# -----------------------------------------------------------------------------
+
+# Styles...
+foreground: &foreground "#a9b1d6"
+lightForeground: &lightForeground "#b4bee6"
+brightForeground: &brightForeground "#c0caf5"
+darkForeground: &darkForeground "#565f89"
+background: &background "default"          # "#1a1b26" for a solid background
+lighterBackground: &lighterBackground "#24283b"
+selection: &selection "#292e42"
+muted: &muted "#414868"
+accent: &accent "#7aa2f7"
+textOnColor: &textOnColor "#1a1b26"   # dark text for colored backgrounds
+
+red: &red "#f7768e"
+orange: &orange "#ff9e64"
+yellow: &yellow "#e0af68"
+green: &green "#9ece6a"
+cyan: &cyan "#449dab"
+brightCyan: &brightCyan "#0db9d7"
+blue: &blue "#7aa2f7"
+magenta: &magenta "#ad8ee6"
+brightMagenta: &brightMagenta "#bb9af7"
+
+# Skin...
+k9s:
+  # General K9s styles
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *brightMagenta
+    logoColorMsg: *foreground
+    logoColorInfo: *brightCyan
+    logoColorWarn: *orange
+    logoColorError: *red
+
+  # Command prompt styles
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *darkForeground
+
+  # ClusterInfoView styles.
+  info:
+    fgColor: *brightMagenta
+    sectionColor: *yellow
+
+  # Help Menu styles
+  help:
+    fgColor: *foreground
+    bgColor: *background
+    keyColor: *accent
+    numKeyColor: *green
+    sectionColor: *blue
+
+  # Dialog styles.
+  dialog:
+    fgColor: *yellow
+    bgColor: *background
+    buttonFgColor: *foreground
+    buttonBgColor: *lighterBackground
+    buttonFocusFgColor: *textOnColor
+    buttonFocusBgColor: *brightMagenta
+    labelFgColor: *brightMagenta
+    fieldFgColor: *cyan
+
+  frame:
+    # Borders styles.
+    border:
+      fgColor: *muted
+      focusColor: *accent
+
+    menu:
+      fgColor: *foreground
+      keyColor: *accent
+      # Used for favorite namespaces
+      numKeyColor: *green
+
+    # CrumbView attributes for history navigation.
+    crumbs:
+      fgColor: *textOnColor
+      bgColor: *blue
+      activeColor: *brightMagenta
+
+    # Resource status and update styles
+    status:
+      newColor: *blue
+      modifyColor: *magenta
+      addColor: *green
+      pendingColor: *orange
+      errorColor: *red
+      highlightColor: *brightCyan
+      killColor: *red
+      completedColor: *darkForeground
+
+    # Border title styles.
+    title:
+      fgColor: *brightMagenta
+      bgColor: *background
+      highlightColor: *yellow
+      counterColor: *green
+      filterColor: *orange
+
+  # Specific views styles
+  views:
+    # Charts skins...
+    charts:
+      bgColor: *background
+      dialBgColor: *background
+      chartBgColor: *lighterBackground
+      defaultDialColors:
+        - *blue
+        - *red
+      defaultChartColors:
+        - *blue
+        - *red
+      resourceColors:
+        batch/v1/jobs:
+          - *blue
+          - *red
+        v1/persistentvolumes:
+          - *blue
+          - *red
+        cpu:
+          - *cyan
+          - *magenta
+        mem:
+          - *green
+          - *yellow
+        v1/events:
+          - *blue
+          - *red
+        v1/pods:
+          - *blue
+          - *red
+
+    # TableView attributes.
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      cursorFgColor: *textOnColor
+      cursorBgColor: *accent
+      markColor: *orange
+      # Header row styles.
+      header:
+        fgColor: *brightForeground
+        bgColor: *lighterBackground
+        sorterColor: *brightCyan
+
+    # Xray view attributes.
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *accent
+      cursorTextColor: *textOnColor
+      graphicColor: *blue
+
+    # YAML info styles.
+    yaml:
+      keyColor: *blue
+      colonColor: *muted
+      valueColor: *foreground
+
+    # Logs styles.
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *foreground
+        bgColor: *lighterBackground
+        toggleOnColor: *green
+        toggleOffColor: *red
